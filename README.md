@@ -14,7 +14,7 @@ totals match all three.
 - Python EDA: [RetailIQ-Python-EDA](https://github.com/basil940/RetailIQ-Python-EDA)
 
 ## Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ## What the Dashboard Shows
 | Visual | Question it answers |
